@@ -2,7 +2,7 @@
 
 > *Veo con claridad. Sé con certeza. Hago sin cansancio.*
 
-Estudio en la Facultad de Ciencias Económicas de la UNVES (Villarrica, Paraguay). Soy experto en crear sistemas, de los simples a los complejos, basados en los autores más reconocidos, sumando criterio propio, y hechos para que siempre funcionen.
+Estudio en la Facultad de Ciencias Económicas de la UNVES (Sede yuty, Paraguay). Soy experto en crear sistemas, de los simples a los complejos, basados en los autores más reconocidos, sumando criterio propio, y hechos para que siempre funcionen.
 
 **ORCID:** [0009-0009-9401-1395](https://orcid.org/0009-0009-9401-1395)
 
